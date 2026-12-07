@@ -8,7 +8,6 @@
 ###   A bit about me:
 
 - 🔭 Founder & CEO of **PT NTJ Application Studio** — integration & upgrade specialists for SMEs and private companies across Indonesia, serving tourism, retail, F&B, faith and non-profit organisations.
-- 🌱 Currently focused on productizing NTJ's core solutions into scalable SaaS modules for the Indonesian market.
 - 💼 NTJ is a **Verified Meta Tech Provider** and an **Odoo Partner** — I build WhatsApp automation, AI virtual agents and Odoo migrations.
 - 👯 Open to collaborating on web apps, mobile apps, and WhatsApp automation projects.
 - 💬 Ask me about Laravel, Vue.js, Go, Flutter, React Native, and agentic AI workflows.
