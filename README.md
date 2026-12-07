@@ -7,7 +7,7 @@
 
 ###   A bit about me:
 
-- 🔭 Founder & Director of **PT NTJ Application Studio** — building enterprise-grade software for SMEs and private companies across Indonesia. Systems NTJ has built since 2023 serve more than 30,000 end users across tourism, retail, faith and F&B organisations.
+- 🔭 Founder & CEO of **PT NTJ Application Studio** — integration & upgrade specialists for SMEs and private companies across Indonesia, serving tourism, retail, F&B, faith and non-profit organisations.
 - 🌱 Currently focused on productizing NTJ's core solutions into scalable SaaS modules for the Indonesian market.
 - 💼 NTJ is a **Verified Meta Tech Provider** and an **Odoo Partner** — I build WhatsApp automation, AI virtual agents and Odoo migrations.
 - 👯 Open to collaborating on web apps, mobile apps, and WhatsApp automation projects.
